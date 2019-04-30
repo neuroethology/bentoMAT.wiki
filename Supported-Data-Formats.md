@@ -1,4 +1,4 @@
-The following data types can be linked in an experiment. See [the following section](##Creating-your-first-experiment) for instructions on loading these data into Bento.
+The following data types can be linked in an experiment. See [Creating Your First Experiment](https://github.com/annkennedy/bento/wiki/Creating-Your-First-Experiment) for instructions on loading these data into Bento.
 #### Calcium imaging data
 * [CNMF-E output](https://github.com/zhoupc/CNMF_E)
 * Any mat file containing a single matrix (any variable name)-- Bento will assume that matrix is arranged as neurons x time
