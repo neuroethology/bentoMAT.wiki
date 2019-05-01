@@ -9,4 +9,4 @@ Multiple annotations per trial supported, in which case files need not be in the
 
 Users are welcome to contribute support for other annotation formats.
 
-See [Using Annotation Structs](https://github.com/annkennedy/bento/wiki/Using-Annotation-Structs) for more information on how annotations are formatted after loading.
+See [Using Annotation Structs](https://github.com/annkennedy/bento/wiki/Using-Annotation-Structs) for information on how annotations are formatted after they've been loaded into Matlab.
