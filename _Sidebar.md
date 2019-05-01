@@ -1,1 +1,1 @@
-What is this?
+### Getting Started with Bento
