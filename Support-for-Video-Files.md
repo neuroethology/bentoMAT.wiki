@@ -1,4 +1,4 @@
-Paths to movie files are loaded by `unpackExperiment` when data is initially loaded into Bento. When a trial is selected for viewing, movies are opened for reading by `loadMovie`.
+Paths to movie files are linked to experiments by `unpackExperiment` when data is initially loaded into Bento. Movies are not opened for reading until a trial is selected in the user interface, when the function `setActiveMouse` calls `loadMovie`.
 
 Movies are read as follows:
 * **.seq format** movies are accessed using [Piotr's Toolbox](https://pdollar.github.io/toolbox/).
