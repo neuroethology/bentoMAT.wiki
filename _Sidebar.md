@@ -4,5 +4,5 @@
 * [Annotating Your Data](https://github.com/annkennedy/bento/wiki/Annotating-Your-Data)
 
 #### Data Formats Supported
-* [Neural Recording Data](https://github.com/annkennedy/bento/wiki/Support-for-Neural-Recording-Data)
+* [Neural Recordings](https://github.com/annkennedy/bento/wiki/Support-for-Neural-Recording-Data)
 * [Videos](https://github.com/annkennedy/bento/wiki/Support-for-Video-Files)
