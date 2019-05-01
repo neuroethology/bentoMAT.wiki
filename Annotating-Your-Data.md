@@ -17,7 +17,7 @@ Creating a channel will toggle visibility of an annotation legend to the left of
 
 Next, add one or more `Behaviors` with the behavior `Add` button. You will be prompted for a behavior name, followed by (if you haven't annotated for this behavior before) a one-character `hotkey` that you will use to toggle the start/stop of annotation. The hotkey can also be changed later.
 
-![](https://github.com/annkennedy/annkennedy.github.io/blob/master/assets/img/bento/bento_creating_annotations.png?raw=true' width='70%')
+![The annotation legend has been added to the left](https://github.com/annkennedy/annkennedy.github.io/blob/master/assets/img/bento/bento_creating_annotations.png?raw=true)
 
 Click `Edit hotkeys` in this legend to change the hotkeys assigned to each behavior, or `Edit colors` to change the color associated with each behavior. If you've created an annotation with this name before, Bento will recover your preferred hotkey/color settings from past sessions.
 
