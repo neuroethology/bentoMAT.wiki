@@ -7,4 +7,4 @@ Bento loads annotation files via the parent function `loadAnyAnnot`, which calls
 
 Users are welcome to contribute support for other annotation formats.
 
-`loadAnyAnnot` returns arguments `annotations, tmax, tmin, FR, fid, hotkeys`. See [Using Annotation Structs](https://github.com/annkennedy/bento/wiki/Using-Annotation-Structs) for details.
+`loadAnyAnnot` returns arguments `annotations, tmax, tmin, FR, fid, hotkeys`. See [Using Annotation Structs](https://github.com/annkennedy/bento/wiki/Using-Annotation-Structs) for more information.
