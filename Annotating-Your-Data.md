@@ -1,6 +1,6 @@
 The Bento interface allows you to create, edit, and load multi-channel annotations. To see a list of external annotation formats that can be loaded into Bento, see [Supported Data Formats](https://github.com/annkennedy/bento/wiki/Supported-Data-Formats).
 
-## Organizing Annotations
+## Organization of Annotations
 Bento annotations are divided into `Channels`, with multiple `Behaviors` annotated per channel. Bento allows any number of channels to be created, and allows multiple annotations per frame within a channel.
 
 While nothing is stopping you from annotating everything in one channel, creating multiple channels can be useful for separating different _types_ of annotation, eg stimulus conditions vs. behavior, or for separating annotations for different animals in a video.
@@ -17,7 +17,7 @@ Creating a channel will toggle visibility of an annotation legend to the left of
 
 Next, add one or more `Behaviors` with the behavior `Add` button. You will be prompted for a behavior name, followed by (if you haven't annotated for this behavior before) a one-character `hotkey` that you will use to toggle the start/stop of annotation. The hotkey can also be changed later.
 
-<div align=center><img src='https://github.com/annkennedy/annkennedy.github.io/blob/master/assets/img/bento/bento_creating_annotations.png?raw=true' width='70%'></div>
+![](https://github.com/annkennedy/annkennedy.github.io/blob/master/assets/img/bento/bento_creating_annotations.png?raw=true' width='70%')
 
 Click `Edit hotkeys` in this legend to change the hotkeys assigned to each behavior, or `Edit colors` to change the color associated with each behavior. If you've created an annotation with this name before, Bento will recover your preferred hotkey/color settings from past sessions.
 
