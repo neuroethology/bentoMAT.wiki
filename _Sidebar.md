@@ -6,3 +6,4 @@
 #### Data Formats Supported
 * [Neural Recording Formats](https://github.com/annkennedy/bento/wiki/Support-for-Neural-Recording-Data)
 * [Video Formats](https://github.com/annkennedy/bento/wiki/Support-for-Video-Files)
+* [Annotation Formats](https://github.com/annkennedy/bento/wiki/Support-for-Annotation-Files)
