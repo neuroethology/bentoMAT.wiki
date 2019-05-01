@@ -1,15 +1,4 @@
 The following data types can be linked in an experiment. See [Creating Your First Experiment](https://github.com/annkennedy/bento/wiki/Creating-Your-First-Experiment) for instructions on loading these data into Bento.
-#### Calcium imaging data
-* [CNMF-E output](https://github.com/zhoupc/CNMF_E)
-* Any mat file containing a single matrix (any variable name)-- Bento will assume that matrix is arranged as neurons x time
-
-#### Video files
-* .seq format (requires [Piotr's Toolbox](https://pdollar.github.io/toolbox/)).
-* Any video type supported by Matlab's VideoReader (mp4, wav, avi...)
-
-Multiple movies per trial supported. Examples:
-* `movie_1.avi;movie_2.avi` stacks movies vertically
-* `movie_1.avi;;movie_2.avi` displays movies side-by-side
 
 #### Behavior annotations
 * Bento .annot files
