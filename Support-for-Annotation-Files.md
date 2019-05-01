@@ -3,7 +3,7 @@ Bento loads annotation files via the parent function `loadAnyAnnot`, which calls
 * **.txt files** can be loaded if they are in one of the following formats:
     * [Caltech Behavior Annotator](https://pdollar.github.io/toolbox/videos/behaviorAnnotator.html) files
     * [Ethovision](https://www.noldus.com/animal-behavior-research/products/ethovision-xt) annotation files, limited support. Code was developed for a particular experiment format in the Anderson lab, and has not yet been generalized.
-* **.annot files** are annotations created by Bento; they are saved in text files with the .annot extension.
+* **.annot files** are annotations created within Bento; they are saved in text files with the .annot extension.
 
 Multiple annotations per trial supported, in which case files need not be in the same format. Example: `file_1.annot;file_2.annot;file_3.txt`
 
