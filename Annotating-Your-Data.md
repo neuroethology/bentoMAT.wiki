@@ -36,4 +36,6 @@ To remove annotations, press the <kbd>Backspace</kbd> or <kbd>Delete</kbd> key, 
 Lastly, the most recent change to annotations can be undone/redone by pressing <kbd>Ctrl</kbd>-<kbd>z</kbd>.
 
 ## Saving Annotations
-Bento will automatically store all annotations made to a given trial if you move between active channels. However annotations must be saved to a file to be accessible in future sessions. Click the disk icon in the annotation toolbar to save annotations for all channels of the current trial into a file using the [Bento `.annot` format](https://github.com/annkennedy/bento/wiki/The-Bento-.annot-format). Bento will also automatically prompt you to save annotations if you move to a different mouse, session, or trial within your dataset; unsaved annotations will be discarded.
+Bento will automatically store all annotations made to a given trial if you move between active channels. However annotations must be saved to a file to be accessible in future sessions.
+
+Click the disk icon in the annotation toolbar to save annotations for all channels of the current trial into a file using the [Bento `.annot` format](https://github.com/annkennedy/bento/wiki/The-Bento-.annot-format). Bento will also automatically prompt you to save annotations if you move to a different mouse, session, or trial within your dataset; unsaved annotations will be discarded.
