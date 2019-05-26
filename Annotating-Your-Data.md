@@ -31,7 +31,9 @@ To start annotation of a new behavior bout, first check to make sure that the `C
 ![Annotations in action](https://github.com/annkennedy/bento/blob/master/docs/annotation_demo.gif?raw=true)
 _Annotation of the Approach behavior is toggled on/off by pressing <kbd>p</kbd>._
 
-To remove annotations, press the <kbd>Backspace</kbd> or <kbd>Delete</kbd> key, scroll/drag to highlight a segment of time, then press <kbd>Backspace</kbd> or <kbd>Delete</kbd> again: this will remove all behavior bouts in the highlighted window in the current channel. To remove only one type of behavior label, press that behavior's `hotkey` (as if you were annotating a new bout), scroll/drag to highlight the window over which you wish to remove that behavior, then press <kbd>Backspace</kbd> or <kbd>Delete</kbd> to end highlighting and remove all occurrences of that behavior in the highlighted window.
+To remove annotations, press the <kbd>Backspace</kbd> or <kbd>Delete</kbd> key, scroll/drag to highlight a segment of time, then press <kbd>Backspace</kbd> or <kbd>Delete</kbd> again: this will remove all behavior bouts in the highlighted window in the current channel.
+
+To remove only one type of behavior label, press that behavior's `hotkey` (as if you were annotating a new bout), scroll/drag to highlight the window over which you wish to remove that behavior, then press <kbd>Backspace</kbd> or <kbd>Delete</kbd> to end highlighting and remove all occurrences of that behavior in the highlighted window.
 
 Lastly, the most recent change to annotations can be undone/redone by pressing <kbd>Ctrl</kbd>-<kbd>z</kbd>.
 
