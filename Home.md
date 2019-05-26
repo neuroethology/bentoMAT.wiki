@@ -7,12 +7,16 @@ Welcome to the Bento wiki. The goal of this wiki is to:
 * [Creating Your First Experiment](https://github.com/annkennedy/bento/wiki/Creating-Your-First-Experiment)
 * Using the Bento Interface
     * [Three Ways to Scroll](https://github.com/annkennedy/bento/wiki/Three-Ways-to-Scroll)
-    * [Toggling Panel Visibility](https://github.com/annkennedy/bento/wiki/Toggling-Panel-Visibility)
+    * [Using Bento Display Panels](https://github.com/annkennedy/bento/wiki/Using-Bento-Display-Panels)
 * [Annotating Your Data](https://github.com/annkennedy/bento/wiki/Annotating-Your-Data)
     * [Organization of Annotations](https://github.com/annkennedy/bento/wiki/Annotating-Your-Data#organization-of-annotations)
     * [Setting up Annotation Channels and Behaviors](https://github.com/annkennedy/bento/wiki/Annotating-Your-Data#setting-up-annotation-channels-and-behaviors)
     * [Adding, Removing, and Editing Annotations](https://github.com/annkennedy/bento/wiki/Annotating-Your-Data#adding-removing-and-editing-annotations)
+    * [Saving Annotations](https://github.com/annkennedy/bento/wiki/Annotating-Your-Data#saving-annotations)
 
+### Manipulating Data within Bento
+* [Plotting 2D projections of neural recording data](https://github.com/annkennedy/bento/wiki/Plotting-2D-projections-of-neural-data)
+* Saving screenshots and movies
 
 ### Data Formats Supported
 * [Neural Recording Formats](https://github.com/annkennedy/bento/wiki/Support-for-Neural-Recording-Data)
