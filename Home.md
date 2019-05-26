@@ -5,9 +5,9 @@ Welcome to the Bento wiki. The goal of this wiki is to:
 ## Table of Contents
 ### Getting Started
 * [Creating Your First Experiment](https://github.com/annkennedy/bento/wiki/Creating-Your-First-Experiment)
-* Using the Bento Interface
-    * [Three Ways to Scroll](https://github.com/annkennedy/bento/wiki/Three-Ways-to-Scroll)
-    * [Using Bento Display Panels](https://github.com/annkennedy/bento/wiki/Using-Bento-Display-Panels)
+* [Using the Bento Interface](https://github.com/annkennedy/bento/wiki/Using-the-Bento-Interface)
+    * [Three Ways to Scroll](https://github.com/annkennedy/bento/wiki/Using-the-Bento-Interface#three-ways-to-scroll)
+    * [Using Bento Display Panels](https://github.com/annkennedy/bento/wiki/Using-the-Bento-Interface#using-bento-display-panels)
 * [Annotating Your Data](https://github.com/annkennedy/bento/wiki/Annotating-Your-Data)
     * [Organization of Annotations](https://github.com/annkennedy/bento/wiki/Annotating-Your-Data#organization-of-annotations)
     * [Setting up Annotation Channels and Behaviors](https://github.com/annkennedy/bento/wiki/Annotating-Your-Data#setting-up-annotation-channels-and-behaviors)
