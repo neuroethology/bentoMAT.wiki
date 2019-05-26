@@ -38,6 +38,6 @@ To remove only one type of behavior label, press that behavior's `hotkey` (as if
 Lastly, the most recent change to annotations can be undone/redone by pressing <kbd>Ctrl</kbd>-<kbd>z</kbd>.
 
 ## Saving Annotations
-Bento will automatically store all annotations made to a given trial if you move between active channels. However annotations must be saved to a file to be accessible in future sessions.
+Bento will automatically store all annotations for a given trial as you move between annotation channels. But to load a different mouse, session, or trial, or for annotations to be accessible in future sessions, you must save your current annotations to a file.
 
 Click the disk icon in the annotation toolbar to save annotations for all channels of the current trial into a file using the [Bento `.annot` format](https://github.com/annkennedy/bento/wiki/The-Bento-.annot-format). Bento will also automatically prompt you to save annotations if you move to a different mouse, session, or trial within your dataset; unsaved annotations will be discarded.
