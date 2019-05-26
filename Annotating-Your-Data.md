@@ -5,7 +5,7 @@ Bento annotations are divided into `Channels`, with multiple `Behaviors` annotat
 
 While nothing is stopping you from annotating everything in one channel, creating multiple channels can be useful for separating different _types_ of annotation, eg stimulus conditions vs. behavior, or for separating annotations for different animals in a video.
 
-## Setting up Annotation Channels and Behaviors for a New Experiment
+## Setting up Annotation Channels and Behaviors
 Bento's Annotation toolbar lets you create and manage new annotation channels and behavior labels.
 
 ![the Bento annotation toolbar](https://github.com/annkennedy/bento/blob/master/docs/bento_annotation_tools.png?raw=true)
