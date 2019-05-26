@@ -1,4 +1,4 @@
-Bento displays data in a set of synchronized Panels, whose visibility can be turned on/off by selecting `Toggle object visibility` from the `Display` menu, or pressing <kbd>Ctrl</kbd>-<kbd>v</kbd>.
+Bento displays data in a set of synchronized Panels, whose visibility can be turned on/off by selecting `Toggle object visibility` from the `Display` menu, or pressing <kbd>Ctrl</kbd>+<kbd>v</kbd>.
 
 ![Panel visibility demo](https://github.com/annkennedy/bento/blob/master/docs/panels_demo.gif?raw=true)
 
