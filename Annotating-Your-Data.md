@@ -25,6 +25,5 @@ You can also toggle the visibility of different behaviors on/off by clicking on 
 
 ## Adding, Removing, and Editing Annotations
 Behavior annotations are toggled on/off by pressing that behavior's `hotkey`, which is listed next to the behavior's name in the `Annotation Legend`. For example, here annotation of the Approach behavior is toggled on/off by pressing <kbd>p</kbd>:
-![Annotations in action]
-(https://github.com/annkennedy/bento/blob/master/docs/annotation_demo.gif?raw=true)
+![Annotations in action](https://github.com/annkennedy/bento/blob/master/docs/annotation_demo.gif?raw=true)
 When an annotation `hotkey` is toggled, scrolling/dragging creates a box highlighting the frames to be labeled on most panels with a time axis (including Traces, Spectrogram, Features, and fineAnnot). Pressing the `hotkey` again stops annotation and adds the annotated bout to the current channel.
