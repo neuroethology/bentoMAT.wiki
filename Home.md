@@ -10,7 +10,7 @@ Welcome to the Bento wiki. The goal of this wiki is to:
     * [Toggling Panel Visibility](https://github.com/annkennedy/bento/wiki/Toggling-Panel-Visibility)
 * [Annotating Your Data](https://github.com/annkennedy/bento/wiki/Annotating-Your-Data)
     * [Organization of Annotations](https://github.com/annkennedy/bento/wiki/Annotating-Your-Data#organization-of-annotations)
-    * [Setting up Annotation Channels and Behaviors for a New Experiment](https://github.com/annkennedy/bento/wiki/Annotating-Your-Data#setting-up-annotation-channels-and-behaviors-for-a-new-experiment)
+    * [Setting up Annotation Channels and Behaviors](https://github.com/annkennedy/bento/wiki/Annotating-Your-Data#setting-up-annotation-channels-and-behaviors)
     * [Adding, Removing, and Editing Annotations](https://github.com/annkennedy/bento/wiki/Annotating-Your-Data#adding-removing-and-editing-annotations)
 
 
