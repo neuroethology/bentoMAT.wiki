@@ -1,7 +1,7 @@
-Data linked in the `Calcium Imaging File` field of the [Bento Experiment Manager](https://github.com/annkennedy/bento/wiki/Creating-Your-First-Experiment) will be plotted in the "traces" panel of Bento, to the right of any linked movies.
+Data linked in the "Calcium Imaging File" field of the [Bento Experiment Manager](https://github.com/annkennedy/bento/wiki/Creating-Your-First-Experiment) will be plotted in the "traces" panel of Bento, to the right of any linked movies. Several [neural recording data formats](https://github.com/annkennedy/bento/wiki/Support-for-Neural-Recording-Data) are supported.
 
 ![the traces panel](https://github.com/annkennedy/bento/blob/master/docs/bento_traces_panel.png?raw=true)
-_The traces panel._
+_The traces panel, displaying DF/F activity of a population of neurons as an image._
 
 ## Basic display options for neural data
 Bento provides several options for adjusting the display of neural activity:
@@ -22,7 +22,10 @@ Finally, the three **Plotting** drop-down menus change the scaling, type, and di
     * The first N nonnegative factors ("NMF") of the plotted traces, computed with non-negative matrix factorization; opens similar interface to PCA to specify dimensions/data used. *Note*: this analysis can take several seconds to complete.
 * **Display style** (right): displays neural activity as either plotted lines, shaded areas (often only works when there are not many traces plotted, eg with PCs), or as an image in which color encodes level of activity.
 
-## Toggling unit visibility
+## Toggling neuron visibility
+You can display only a subset of neurons by selecting **Display &rarr; Select traces to show**. This opens an interface of radio-buttons to toggle display of neurons on or off. If neurons have been reordered (see below), neuron numbers refer to the order in which traces are plotted, with neuron 1 at the top of the traces panel.
+
+## Sorting traces
 _under construction_
 
 ## Plotting 2D projections of neural data
