@@ -4,6 +4,8 @@ Data linked in the `Calcium Imaging File` field of the [Bento Experiment Manager
 Bento provides several options for adjusting the display of neural activity:
 
 ![the trace display toolbar](https://github.com/annkennedy/bento/blob/master/docs/bento_trace_tools.png?raw=true)
+_The trace display toolbar._
+
 The **Window** box determines the time window (in seconds) around the current time that is displayed in plotted neural activity traces, and in all other panels with a time axis (including tracking features, the fine-annotation panel, and the audio spectrogram).
 
 When multiple traces are being plotted as Lines or Areas (see below), the **Trace zoom** buttons will scale up/down the amplitude of all plotted traces.
