@@ -26,7 +26,9 @@ Finally, the three **Plotting** drop-down menus change the scaling, type, and di
 You can display only a subset of neurons by selecting **Display &rarr; Select traces to show**. This opens an interface of radio-buttons to toggle display of neurons on or off. If neurons have been reordered (see below), neuron numbers refer to the order in which traces are plotted, with neuron 1 at the top of the traces panel.
 
 ## Sorting traces
-_under construction_
+Bento comes with two interfaces for sorting neurons according to their response properties, available in the **Plugins** menu.
+* **Kmeans clustering** will group neurons into K clusters based on their activity, using the [K-means clustering algorithm](https://en.wikipedia.org/wiki/K-means_clustering). Users must specify the value of K and which trials are used during clustering. You may also elect to perform clustering only on activity from certain portions of a trial, and may choose to cluster based on raw or [z-scored](https://en.wikipedia.org/wiki/Standard_score) data.
+* **Sort neurons by tuning** will sort neurons based on the degree of difference in their activity under a pair of conditions, called their "Choice Probability" (CP) ([Britten et al. 1995](http://www.cns.nyu.edu/~tony/Publications/britten-newsome-shadlen-celebrini-1996.pdf), see also [ED Fig. 4](https://www.nature.com/articles/nature23885#f8) of Remedios, Kennedy et al. 2017.) For each neuron, this analysis computes a histogram of neural activity under condition A, and a second histogram of neural activity under condition B, and quantifies the degree of separation of the two histograms by plotting them against each other and taking the area under the curve.
 
 ## Plotting 2D projections of neural data
 _under construction_
