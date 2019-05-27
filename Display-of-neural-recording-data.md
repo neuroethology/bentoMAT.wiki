@@ -13,10 +13,10 @@ When multiple traces are being plotted as Lines or Areas (see below), the **Trac
 Finally, the three **Plotting** drop-down menus change the scaling, type, and display method of plotted traces:
 * **Scaling menu** (left): *raw* plots of neural activity traces are on the same scale, so that level of activity of two neurons can be directly compared. *zscored* plots normalize the activity of each neuron to have mean zero and standard deviation 1. When traces are *scaled by trial*, trace scaling or zscoring is performed just over the current trial; when *scaled by session*, scaling/zscoring is performed over all trials for a given session.
 * **Values plotted** (center): allows you to plot either
-    * The original neural activity traces ("units")
-    * A smoothed time derivative of activity traces ("d/dt"), which can make it easier to see even onsets in calcium imaging data.
-    * The first N principal components ("PCs") of the plotted traces; opens a second interface to determine how many PCs to compute, and which trials to compute them from.
-    * The first N nonnegative factors ("NMF") of the plotted traces, computed with non-negative matrix factorization; opens similar interface to PCA to specify dimensions/data used. *Note*: analysis can take several seconds to complete.
+    * The original neural activity ("units")
+    * A smoothed time derivative of activity ("d/dt"). This can make it easier to see event onsets in calcium imaging data.
+    * The first N principal components ("PCs") of the plotted traces; if selected, Bento opens a second interface to determine how many PCs to compute, and which trials to compute them from.
+    * The first N nonnegative factors ("NMF") of the plotted traces, computed with non-negative matrix factorization; opens similar interface to PCA to specify dimensions/data used. *Note*: this analysis can take several seconds to complete.
 * **Display style** (right): displays neural activity as either plotted lines, shaded areas (often only works when there are not many traces plotted, eg with PCs), or as an image in which color encodes level of activity.
 
 ## Toggling unit visibility
