@@ -1,4 +1,6 @@
+The main Bento interface is comprised of a small set of toolbars for dataset navigation and display, as well as a series of Panels that contain whatever data is available for a particular trial. For example, here is a Bento session with two behavior videos, recorded neural activity, and annotations of animal behavior:
 
+![The Bento Interface](https://github.com/annkennedy/bento/blob/master/docs/bento_screenshot_labeled.png?raw=true)
 
 ## Three Ways to Scroll
 ### Method 1: Keyboard Input
@@ -18,7 +20,7 @@ Panels with a time axis (fineAnnot, spectrograms, calcium traces, pose features)
 
 
 ## Using Bento Display Panels
-Bento displays data in a set of synchronized Panels, whose visibility can be turned on/off by selecting `Toggle object visibility` from the `Display` menu, or pressing <kbd>Ctrl</kbd>+<kbd>v</kbd>.
+Bento displays data in a set of synchronized Panels, whose visibility can be turned on/off by selecting **Display &rarr; Toggle object visibility** or pressing <kbd>Ctrl</kbd>+<kbd>V</kbd>.
 
 ![Panel visibility demo](https://github.com/annkennedy/bento/blob/master/docs/panels_demo.gif?raw=true)
 
