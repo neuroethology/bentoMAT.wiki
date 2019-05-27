@@ -1,4 +1,6 @@
 Data linked in the `Calcium Imaging File` field of the [Bento Experiment Manager](https://github.com/annkennedy/bento/wiki/Creating-Your-First-Experiment) will be plotted in the "traces" panel of Bento, to the right of any linked movies.
+![the traces panel](https://github.com/annkennedy/bento/blob/master/docs/bento_trace_panel.png?raw=true)
+_The traces panel._
 
 ## Basic display options for neural data
 Bento provides several options for adjusting the display of neural activity:
