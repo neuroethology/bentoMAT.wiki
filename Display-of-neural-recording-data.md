@@ -1,7 +1,8 @@
 Data linked in the `Calcium Imaging File` field of the [Bento Experiment Manager](https://github.com/annkennedy/bento/wiki/Creating-Your-First-Experiment) will be plotted in the `traces` Panel of Bento, to the right of any linked movies.
 
 ## Basic display options for neural data
-Bento includes a toolbar that provides several options for displaying neural activity:
+Bento provides several options for adjusting the display of neural activity:
+
 ![the trace display toolbar](https://github.com/annkennedy/bento/blob/master/docs/bento_trace_tools.png?raw=true)
 The **Window** box determines the time window (in seconds) around the current time that is displayed in plotted neural activity traces, and in all other panels with a time axis (including tracking features, the fine-annotation panel, and the audio spectrogram).
 
