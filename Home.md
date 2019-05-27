@@ -15,7 +15,9 @@ Welcome to the Bento wiki. The goal of this wiki is to:
     * [Saving Annotations](https://github.com/annkennedy/bento/wiki/Annotating-Your-Data#saving-annotations)
 
 ### Manipulating Data within Bento
-* [Plotting 2D projections of neural recording data](https://github.com/annkennedy/bento/wiki/Plotting-2D-projections-of-neural-data)
+* [Display of Neural Recording Data](https://github.com/annkennedy/bento/wiki/Display-of-neural-recording-data)
+    * [Basic display options](https://github.com/annkennedy/bento/wiki/Display-of-neural-recording-data#basic-display-options-for-neural-data)
+    * [Plotting 2D projections of neural data](https://github.com/annkennedy/bento/wiki/Display-of-neural-recording-data#plotting-2d-projections-of-neural-data)
 * Saving screenshots and movies
 
 ### Data Formats Supported
