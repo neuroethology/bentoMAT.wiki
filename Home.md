@@ -16,6 +16,7 @@ Welcome to the Bento wiki. The goal of this wiki is to:
 * [Display of neural recording data](https://github.com/annkennedy/bento/wiki/Display-of-neural-recording-data)
     * [Basic display options](https://github.com/annkennedy/bento/wiki/Display-of-neural-recording-data#basic-display-options-for-neural-data)
     * [Toggling unit visibility](https://github.com/annkennedy/bento/wiki/Display-of-neural-recording-data#toggling-unit-visibility)
+    * [Sorting traces](https://github.com/annkennedy/bento/wiki/Display-of-neural-recording-data#sorting-traces)
     * [Plotting 2D projections of neural data](https://github.com/annkennedy/bento/wiki/Display-of-neural-recording-data#plotting-2d-projections-of-neural-data)
 
 
